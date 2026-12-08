@@ -7,11 +7,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/jeffersongoncalves/laravel-package-rust/releases/download/0.1.0/laravel-package-rust-0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "8d90f5bbeb83e59c6a2107f99817e7940b4983b03d2b0c5c455d4abd68890cfd"
     },
     "arm64": {
       "url": "https://github.com/jeffersongoncalves/laravel-package-rust/releases/download/0.1.0/laravel-package-rust-0.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "6c5c4fb8bb3c03a032fb661a4ed0332dbb5ecb4b5df48e9a13cc5faf60e96124"
     }
   },
   "bin": "laravel-package.exe",
