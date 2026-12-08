@@ -1,0 +1,31 @@
+
+   INFO  [dry-run] Scaffolded acme/foo at dry.  
+
+  write (dry-run) composer.json
+  write (dry-run) .editorconfig
+  write (dry-run) .gitattributes
+  write (dry-run) .gitignore
+  write (dry-run) LICENSE.md
+  write (dry-run) CHANGELOG.md
+  write (dry-run) phpstan.neon.dist
+  write (dry-run) phpunit.xml.dist
+  write (dry-run) README.md
+  write (dry-run) tests/TestCase.php
+  write (dry-run) tests/Pest.php
+  write (dry-run) src/FooServiceProvider.php
+  write (dry-run) src/Facades/Foo.php
+  write (dry-run) config/foo.php
+  write (dry-run) .github/workflows/tests.yml
+  write (dry-run) .github/workflows/pint.yml
+  write (dry-run) .github/workflows/phpstan.yml
+  write (dry-run) .github/workflows/update-changelog.yml
+  write (dry-run) .github/workflows/dependabot-auto-merge.yml
+  git: (dry-run) git init -q | (dry-run) git checkout -q -B main | (dry-run) git add . | (dry-run) git commit -q -m "chore: scaffold package structure"
+
+   INFO  Next steps:  
+
+  - composer install
+  - vendor/bin/pest
+  - vendor/bin/phpstan analyse
+  - vendor/bin/pint
+  - gh repo create acme/foo --public --source=dry --remote=origin --push

@@ -1,0 +1,29 @@
+INFO  Scaffolded acme/laravel-widget at widget.  
+
+  write composer.json
+  write .editorconfig
+  write .gitattributes
+  write .gitignore
+  write LICENSE.md
+  write CHANGELOG.md
+  write phpstan.neon.dist
+  write phpunit.xml.dist
+  write README.md
+  write tests/TestCase.php
+  write tests/Pest.php
+  write src/WidgetServiceProvider.php
+  write src/Facades/Widget.php
+  write config/widget.php
+  write .github/workflows/tests.yml
+  write .github/workflows/pint.yml
+  write .github/workflows/phpstan.yml
+  write .github/workflows/update-changelog.yml
+  write .github/workflows/dependabot-auto-merge.yml
+
+   INFO  Next steps:  
+
+  - composer install
+  - vendor/bin/pest
+  - vendor/bin/phpstan analyse
+  - vendor/bin/pint
+  - gh repo create acme/laravel-widget --public --source=widget --remote=origin --push
