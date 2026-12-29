@@ -39,7 +39,7 @@ winget install JeffersonGoncalves.LaravelPackageRust
 **Cargo**
 
 ```console
-cargo install laravel-package-rust
+cargo install jeffersongoncalves-laravel-package-rust
 ```
 
 **Download**: grab the archive for your machine from [Releases](https://github.com/jeffersongoncalves/laravel-package-rust/releases) (`x86_64-pc-windows-msvc` for most PCs, `aarch64-pc-windows-msvc` for ARM) and put `laravel-package.exe` in a folder on your `PATH`. Linux (static musl) and macOS builds are there too.

@@ -1,6 +1,6 @@
 [package]
-name = "laravel-package-rust"
-version = "0.1.1"
+name = "jeffersongoncalves-laravel-package-rust"
+version = "0.1.2"
 edition = "2024"
 rust-version = "1.85"
 description = "Scaffold new open-source Laravel packages (Spatie-style skeleton, CI workflows, git repo on main) from the terminal, fully non-interactive."
