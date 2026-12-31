@@ -1,17 +1,17 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Scaffold new open-source Laravel packages: Spatie-style skeleton, CI workflows and a git repo on main.",
   "homepage": "https://github.com/jeffersongoncalves/laravel-package-rust",
   "license": "MIT",
   "notes": "Installs as `laravel-package`. Run `composer global remove jeffersongoncalves/laravel-package-cli` first if you have the PHP version.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jeffersongoncalves/laravel-package-rust/releases/download/0.1.2/laravel-package-rust-0.1.2-x86_64-pc-windows-msvc.zip",
-      "hash": "af8fdac936b118ee75c6789ffa61430791ea372dd66ff8351d5a86d25c60d1de"
+      "url": "https://github.com/jeffersongoncalves/laravel-package-rust/releases/download/0.1.3/laravel-package-rust-0.1.3-x86_64-pc-windows-msvc.zip",
+      "hash": "1bae225a32aaa17579bc4c1a619a8c432f39382ecd2a1991a7ef6573bf186f72"
     },
     "arm64": {
-      "url": "https://github.com/jeffersongoncalves/laravel-package-rust/releases/download/0.1.2/laravel-package-rust-0.1.2-aarch64-pc-windows-msvc.zip",
-      "hash": "842f41c2dbb81856f8131b577473af6007f8444637665499181d54da7e357af9"
+      "url": "https://github.com/jeffersongoncalves/laravel-package-rust/releases/download/0.1.3/laravel-package-rust-0.1.3-aarch64-pc-windows-msvc.zip",
+      "hash": "2035579af7fd545d5901e2bb29249d1ff659a94bb87f90a6f7ad0401ebe8b03a"
     }
   },
   "bin": "laravel-package.exe",
